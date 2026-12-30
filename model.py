@@ -130,8 +130,13 @@ def ols_predict(X, theta):
     predicted = X @ theta
     return predicted
 
-# Step 15 - mean_absolute_error (not yet solved)
-# TODO: implement
+# Step 15 - mean_absolute_error
+def mean_absolute_error(y_true, y_pred):
+    # TODO: return the mean absolute error between targets and predictions
+    error = y_pred - y_true
+    abs_error = np.abs(error)
+    mean_abs_error = np.mean(abs_error)
+    return mean_abs_error
 
 # Step 16 - root_mean_squared_error (not yet solved)
 # TODO: implement
