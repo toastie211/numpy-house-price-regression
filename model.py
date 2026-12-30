@@ -156,8 +156,19 @@ def root_mean_squared_error(y_true, y_pred):
     root_mean_error = np.sqrt(mean_sq_error)
     return root_mean_error
 
-# Step 17 - r_squared (not yet solved)
-# TODO: implement
+# Step 17 - r_squared
+def r_squared(y_true, y_pred):
+    # TODO: Compute R^2 = 1 - SS_res/SS_tot (return 0.0 if SS_tot is 0)...
+    res = y_true - y_pred
+    avg_y = np.mean(y_true)
+    tot = y_true - avg_y
+    SS_res = np.sum(res**2)
+    SS_tot = np.sum(tot**2)
+    r_sq = 1 - (SS_res / SS_tot)
+    if SS_tot == 0:
+        return 0.0
+    else:
+        return r_sq
 
 # Step 18 - residual_summary (not yet solved)
 # TODO: implement
