@@ -138,8 +138,23 @@ def mean_absolute_error(y_true, y_pred):
     mean_abs_error = np.mean(abs_error)
     return mean_abs_error
 
-# Step 16 - root_mean_squared_error (not yet solved)
-# TODO: implement
+# Step 16 - root_mean_squared_error
+def root_mean_squared_error(y_true, y_pred):
+    """Compute root mean squared error between targets and predictions.
+
+    Args:
+        y_true (np.ndarray): Ground-truth targets, shape (N,).
+        y_pred (np.ndarray): Predicted targets, shape (N,).
+
+    Returns:
+        float: RMSE value.
+    """
+    # TODO: return the root mean squared error as a Python float
+    error = y_pred - y_true
+    sq_error = error ** 2
+    mean_sq_error = np.mean(sq_error)
+    root_mean_error = np.sqrt(mean_sq_error)
+    return root_mean_error
 
 # Step 17 - r_squared (not yet solved)
 # TODO: implement
