@@ -116,8 +116,13 @@ def subset_xy(X, y, indices):
     y_sub = y[indices]
     return X_sub, y_sub
 
-# Step 13 - ols_fit (not yet solved)
-# TODO: implement
+# Step 13 - ols_fit
+def ols_fit(X, y):
+    # TODO: return the ordinary-least-squares weight vector for a linear model.
+    X = np.array(X)
+    y = np.array(y)
+    ols = np.linalg.lstsq(X, y, rcond = None)
+    return ols[0]
 
 # Step 14 - ols_predict (not yet solved)
 # TODO: implement
