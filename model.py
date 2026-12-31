@@ -178,13 +178,13 @@ def residual_summary(y_true, y_pred):
     r_std = np.std(r)
     r_median_abs = np.median(np.abs(r))
     
-    sum = {
-        'mean' : r_mean,
-        'std' : r_std,
-        'median_abs' : r_median_abs
+    summary = {
+        'mean' : r_mean.astype(float),
+        'std' : r_std.astype(float),
+        'median_abs' : r_median_abs.astype(float)
     }
 
-    return sum
+    return summary
 
 # Step 19 - prepare_cleaned_features (not yet solved)
 # TODO: implement
